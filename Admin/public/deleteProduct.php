@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../connection/auth.php'; ?>
 <?php
     require_once '../connection/connectData.php';
     if(isset($_GET['p_id'])) {

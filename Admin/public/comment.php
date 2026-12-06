@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../connection/auth.php'; ?>
 <!DOCTYPE html>
 <html :class="{ 'theme-dark': dark }" x-data="data()" lang="en">
 
