@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../connection/auth.php'; ?>
 <!-- Trang chỉnh sửa sản phẩm (editProduct.php) -->
 <?php
 // Import file kết nối CSDL

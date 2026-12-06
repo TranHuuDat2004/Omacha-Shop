@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../connection/auth.php'; ?>
 <?php
 // Kết nối đến cơ sở dữ liệu
 $servername = "localhost";
